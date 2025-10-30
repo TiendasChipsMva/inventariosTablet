@@ -1,0 +1,13 @@
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\bin\Debug\InventariosTablet.exe.config
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\bin\Debug\InventariosTablet.exe
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\bin\Debug\InventariosTablet.pdb
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\obj\Debug\InventariosTablet.Form1.resources
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\obj\Debug\InventariosTablet.Form2.resources
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\obj\Debug\InventariosTablet.Properties.Resources.resources
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\obj\Debug\InventariosTablet.csproj.GenerateResource.cache
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\obj\Debug\InventariosTablet.csproj.CoreCompileInputs.cache
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\obj\Debug\InventariosTablet.exe
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\obj\Debug\InventariosTablet.pdb
+C:\Users\mantenimiento\Source\Repos\InventariosTablet\obj\Debug\InventariosTablet.csproj.AssemblyReference.cache
+C:\Users\mantenimiento\source\repos\InventariosTablet\bin\Debug\sucursales\sucursales.txt
+C:\Users\mantenimiento\source\repos\InventariosTablet\obj\Debug\InventariosTablet.exe.config

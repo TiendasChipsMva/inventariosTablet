@@ -1,0 +1,59 @@
+MATRIZ|svr-pcm001|PCMPharmacysoftPtoVta001
+DE LA FUENTE|svr-pcm003|PCMPharmacysoftPtoVta003
+CHIPS GUADALUPE|svr-pcm005|PCMPharmacysoftPtoVta006
+CHIPS ESTANCIAS|svr-pcm007|PCMPharmacysoftPtoVta007
+CHIPS PRADERAS|svr-pcm008|PCMPharmacysoftPtoVta008
+CHIPS HIPODROMO|svr-pcm009|PCMPharmacysoftPtoVta009
+HOSPITAL|svr-pcm010|PCMPharmacysoftPtoVta010
+CEDI|svr-pcm012|PCMPharmacysoftPtoVta012
+CHIPS VALLE|svr-pcm013|PCMPharmacysoftPtoVta013
+CHIPS NACIONAL|svr-pcm015|PCMPharmacysoftPtoVta015
+CHIPS BORJA|svr-pcm016|PCMPharmacysoftPtoVta016
+CHIPS COLINAS DE SANTIAGO|svr-pcm017|PCMPharmacysoftPtoVta017
+CHIPS DURAZNOS|svr-pcm018|PCMPharmacysoftPtoVta018
+CHIPS DEL RIO|svr-pcm019|PCMPharmacysoftPtoVta019
+CHIPS OTILIO|svr-pcm020|PCMPharmacysoftPtoVta020
+CHIPS MISIONES|svr-pcm021|PCMPharmacysoftPtoVta021
+CHIPS MATAMOROS|svr-pcm022|PCMPharmacysoftPtoVta022
+CHIPS BRISAS|svr-pcm023|PCMPharmacysoftPtoVta023
+CHIPS SIDERMEX|svr-pcm024|PCMPharmacysoftPtoVta024
+CHIPS INDEPENDENCIA|svr-pcm025|PCMPharmacysoftPtoVta025
+CHIPS DIANA LAURA|svr-pcm026|PCMPharmacysoftPtoVta026
+CHIPS CUATROCIENEGAS|svr-pcm027|PCMPharmacysoftPtoVta027
+CHIPS AVIACION|svr-pcm028|PCMPharmacysoftPtoVta028
+CHIPS XOCHIPILLI|svr-pcm029|PCMPharmacysoftPtoVta029
+CHIPS SOLEDAD|svr-pcm030|PCMPharmacysoftPtoVta030
+CHIPS ASTURIAS|svr-pcm031|PCMPharmacysoftPtoVta031
+CHIPS ALAMO|svr-pcm032|PCMPharmacysoftPtoVta032
+CHIPS SAN MIGUEL|svr-pcm034|PCMPharmacysoftPtoVta034
+CHIPS NADADORES|svr-pcm033|PCMPharmacysoftPtoVta033
+CHIPS SAN BUENAVENTURA|svr-pcm035|PCMPharmacysoftPtoVta035
+CHIPS MORELOS|svr-pcm036|PCMPharmacysoftPtoVta036
+CHIPS AGUILAR|svr-pcm037|PCMPharmacysoftPtoVta037
+CHIPS CASTAÑOS|svr-pcm038|PCMPharmacysoftPtoVta038
+CHIPS SANJOSE|svr-pcm039|PCMPharmacysoftPtoVta039
+CHIPS CAMPANARIO|svr-pcm040|PCMPharmacysoftPtoVta040
+CHIPS BARRERA|svr-pcm041|PCMPharmacysoftPtoVta041
+CHIPS 10 DE MAYO|svr-pcm042|PCMPharmacysoftPtoVta042
+CHIPS JUAN GIL|svr-pcm043|PCMPharmacysoftPtoVta043
+CHIPS JUAREZ|svr-pcm044|PCMPharmacysoftPtoVta044
+CHIPS PLAZA CIENEGAS|svr-pcm045|PCMPharmacysoftPtoVta045
+CHIPS GRANJAS|svr-pcm046|PCMPharmacysoftPtoVta046
+CHIPS CEDROS|svr-pcm047|PCMPharmacysoftPtoVta047
+CHIPS LINDA VISTA|svr-pcm049|PCMPharmacysoftPtoVta049
+CHIPS EL AGUILA|svr-pcm050|PCMPharmacysoftPtoVta050
+CHIPS CAÑADA|svr-pcm051|PCMPharmacysoftPtoVta051
+CHIPS PALMA|svr-pcm052|PCMPharmacysoftPtoVta052
+CERVEDIPO 69|svr-pcm053|PCMPharmacysoftPtoVta053
+CHIPS GUERRERO|svr-pcm054|PCMPharmacysoftPtoVta054
+CHIPS MEZQUITAL|svr-pcm055|PCMPharmacysoftPtoVta055
+CHIPS MAGISTERIO|svr-pcm056|PCMPharmacysoftPtoVta056
+CHIPS OCCIDENTAL|svr-pcm057|PCMPharmacysoftPtoVta057
+CHIPS LA SALLE|svr-pcm058|PCMPharmacysoftPtoVta058
+CHIPS CALDERON|svr-pcm059|PCMPharmacysoftPtoVta059
+CHIPS LAS TORRES|svr-pcm060|PCMPharmacysoftPtoVta060
+CHIPS LA RIBERA|svr-pcm061|PCMPharmacysoftPtoVta061
+CHIPS LOS BOSQUES|svr-pcm062|PCMPharmacysoftPtoVta062
+CHIPS CEDI|svr-pcm063|PCMPharmacysoftPtoVta063
+CHIPS VILLAS|svr-pcm064|PCMPharmacysoftPtoVta064
+CHIPS MONTERREY|svr-pcm065|PCMPharmacysoftPtoVta065
